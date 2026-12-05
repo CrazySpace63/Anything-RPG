@@ -1,9 +1,9 @@
-#Welcome!\
+#Welcome!
 
 This is Anything RPG!
 I want this to be a top down 2d MMORPG, with a player run everything (economy, government, code ;P ) and that's pretty much it!
 
-##How to contribute!\
+##How to contribute!
 
 1. Fork the repository.
 
@@ -17,7 +17,7 @@ I want this to be a top down 2d MMORPG, with a player run everything (economy, g
 
 7. Submit a pull request.
 
-##What to add?\
+##What to add?
 
 When this project is done it should be fun to play, interoperate that how you will.
 
@@ -28,7 +28,7 @@ Here is a list of things that you could add;
 4. anyone should be able to play (maybe on a website?),
 5. feel free to add anything else! (as long as it is appropriate)
 
-##Our guidelines\
+##Our guidelines
 
 No generative AI (Code, Art and Music)
 No inappropriate meterial
