@@ -7,11 +7,9 @@ I want this to be a top down 2d MMORPG, with a player run everything (economy, g
 
 1. Fork the repository.
 
-2. Clone your fork: ```bash
-  git clone https://github.com/CrazySpace63/Anything-RPG.git```
+2. Clone your fork: ```git clone https://github.com/CrazySpace63/Anything-RPG.git```
 
-4. Create a new branch: ```bash
-    git checkout -b feature/my-feature```
+4. Create a new branch: ```git checkout -b feature/my-feature```
  
 6. Make your changes and test them.
 
