@@ -4,7 +4,6 @@ Welcome!
 This is anything rpg,
 an open source game that anyone (hopefully you to!) can contribute toward.
 
-Currently there is nothing in this file, but maybe you can change that!
 This is my first time doing something like this before so fingers crossed!
 
 When this project is done it should be fun to play,
